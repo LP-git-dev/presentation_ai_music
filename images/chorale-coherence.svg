@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" font-family="Georgia, serif"><title>Temporal and harmonic coherence in a four-part chorale</title><rect width="960" height="360" rx="12" fill="#faf8f2"/>
+<text x="475" y="40" text-anchor="middle" font-size="26">Temporal coherence</text><path d="M170 57H823l-10 -5m10 5 -10 5" fill="none" stroke="#534c44" stroke-width="2"/>
+<rect x="526" y="74" width="94" height="214" fill="#e9dfc9"/>
+<text x="135" y="111" text-anchor="end" font-size="21" fill="#96384a">Soprano</text>
+<rect x="155" y="100" width="117" height="10" rx="4" fill="#96384a"/>
+<rect x="279" y="94" width="117" height="10" rx="4" fill="#96384a"/>
+<rect x="403" y="82" width="117" height="10" rx="4" fill="#96384a"/>
+<rect x="527" y="94" width="117" height="10" rx="4" fill="#96384a"/>
+<rect x="651" y="100" width="117" height="10" rx="4" fill="#96384a"/>
+<rect x="775" y="112" width="117" height="10" rx="4" fill="#96384a"/>
+<text x="135" y="165" text-anchor="end" font-size="21" fill="#38647a">Alto</text>
+<rect x="155" y="154" width="117" height="10" rx="4" fill="#38647a"/>
+<rect x="279" y="142" width="117" height="10" rx="4" fill="#38647a"/>
+<rect x="403" y="130" width="117" height="10" rx="4" fill="#38647a"/>
+<rect x="527" y="142" width="117" height="10" rx="4" fill="#38647a"/>
+<rect x="651" y="154" width="117" height="10" rx="4" fill="#38647a"/>
+<rect x="775" y="160" width="117" height="10" rx="4" fill="#38647a"/>
+<text x="135" y="207" text-anchor="end" font-size="21" fill="#987124">Tenor</text>
+<rect x="155" y="196" width="117" height="10" rx="4" fill="#987124"/>
+<rect x="279" y="196" width="117" height="10" rx="4" fill="#987124"/>
+<rect x="403" y="184" width="117" height="10" rx="4" fill="#987124"/>
+<rect x="527" y="196" width="117" height="10" rx="4" fill="#987124"/>
+<rect x="651" y="196" width="117" height="10" rx="4" fill="#987124"/>
+<rect x="775" y="214" width="117" height="10" rx="4" fill="#987124"/>
+<text x="135" y="279" text-anchor="end" font-size="21" fill="#3e7160">Bass</text>
+<rect x="155" y="268" width="117" height="10" rx="4" fill="#3e7160"/>
+<rect x="279" y="238" width="117" height="10" rx="4" fill="#3e7160"/>
+<rect x="403" y="226" width="117" height="10" rx="4" fill="#3e7160"/>
+<rect x="527" y="238" width="117" height="10" rx="4" fill="#3e7160"/>
+<rect x="651" y="268" width="117" height="10" rx="4" fill="#3e7160"/>
+<rect x="775" y="256" width="117" height="10" rx="4" fill="#3e7160"/>
+<path d="M573 288v16" stroke="#534c44" stroke-width="2"/><text x="573" y="335" text-anchor="middle" font-size="26">Harmonic coherence</text></svg>
