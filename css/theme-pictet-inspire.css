@@ -85,17 +85,14 @@
 }
 
 .reveal ul li::before {
-  content: "-";
+  content: "";
   position: absolute;
   left: 0;
-  top: 0.15em;
-  color: var(--cuivre);
-  font-size: 0.65em;
-}
-
-.reveal ul li {
-  position: relative;
-  padding-left: 0.65em;
+  top: 0.55em;
+  width: 0.35em;
+  height: 0.35em;
+  border-radius: 50%;
+  background-color: var(--cuivre);
 }
 
 /* Éléments d'accent */
