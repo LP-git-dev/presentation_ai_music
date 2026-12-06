@@ -1,32 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" font-family="Georgia, serif"><title>Temporal and harmonic coherence in a four-part chorale</title><rect width="960" height="360" rx="12" fill="#faf8f2"/>
-<text x="475" y="40" text-anchor="middle" font-size="26">Temporal coherence</text><path d="M170 57H823l-10 -5m10 5 -10 5" fill="none" stroke="#534c44" stroke-width="2"/>
-<rect x="526" y="74" width="94" height="214" fill="#e9dfc9"/>
-<text x="135" y="111" text-anchor="end" font-size="21" fill="#96384a">Soprano</text>
-<rect x="155" y="100" width="117" height="10" rx="4" fill="#96384a"/>
-<rect x="279" y="94" width="117" height="10" rx="4" fill="#96384a"/>
-<rect x="403" y="82" width="117" height="10" rx="4" fill="#96384a"/>
-<rect x="527" y="94" width="117" height="10" rx="4" fill="#96384a"/>
-<rect x="651" y="100" width="117" height="10" rx="4" fill="#96384a"/>
-<rect x="775" y="112" width="117" height="10" rx="4" fill="#96384a"/>
-<text x="135" y="165" text-anchor="end" font-size="21" fill="#38647a">Alto</text>
-<rect x="155" y="154" width="117" height="10" rx="4" fill="#38647a"/>
-<rect x="279" y="142" width="117" height="10" rx="4" fill="#38647a"/>
-<rect x="403" y="130" width="117" height="10" rx="4" fill="#38647a"/>
-<rect x="527" y="142" width="117" height="10" rx="4" fill="#38647a"/>
-<rect x="651" y="154" width="117" height="10" rx="4" fill="#38647a"/>
-<rect x="775" y="160" width="117" height="10" rx="4" fill="#38647a"/>
-<text x="135" y="207" text-anchor="end" font-size="21" fill="#987124">Tenor</text>
-<rect x="155" y="196" width="117" height="10" rx="4" fill="#987124"/>
-<rect x="279" y="196" width="117" height="10" rx="4" fill="#987124"/>
-<rect x="403" y="184" width="117" height="10" rx="4" fill="#987124"/>
-<rect x="527" y="196" width="117" height="10" rx="4" fill="#987124"/>
-<rect x="651" y="196" width="117" height="10" rx="4" fill="#987124"/>
-<rect x="775" y="214" width="117" height="10" rx="4" fill="#987124"/>
-<text x="135" y="279" text-anchor="end" font-size="21" fill="#3e7160">Bass</text>
-<rect x="155" y="268" width="117" height="10" rx="4" fill="#3e7160"/>
-<rect x="279" y="238" width="117" height="10" rx="4" fill="#3e7160"/>
-<rect x="403" y="226" width="117" height="10" rx="4" fill="#3e7160"/>
-<rect x="527" y="238" width="117" height="10" rx="4" fill="#3e7160"/>
-<rect x="651" y="268" width="117" height="10" rx="4" fill="#3e7160"/>
-<rect x="775" y="256" width="117" height="10" rx="4" fill="#3e7160"/>
-<path d="M573 288v16" stroke="#534c44" stroke-width="2"/><text x="573" y="335" text-anchor="middle" font-size="26">Harmonic coherence</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" font-family="Georgia, serif">
+  <title>Temporal and harmonic coherence in a four-part chorale</title>
+  <desc>Read each voice from left to right. The highlighted column marks four notes sounding together.</desc>
+  <rect width="960" height="360" rx="12" fill="#faf6ef"/>
+  <text x="476" y="31" text-anchor="middle" font-size="25" fill="#302924">Temporal coherence</text>
+  <path d="M201 50H855m-10 -6 10 6 -10 6" fill="none" stroke="#954716" stroke-width="3"/>
+  <rect x="574" y="64" width="50" height="237" rx="9" fill="#f1dcc2"/>
+  <text x="147" y="101" text-anchor="end" font-size="24" fill="#96384a">Soprano</text>
+  <path d="M170 108h720" stroke="#a89a87"/>
+  <path d="M170 101h720" stroke="#a89a87"/>
+  <path d="M170 94h720" stroke="#a89a87"/>
+  <path d="M170 87h720" stroke="#a89a87"/>
+  <path d="M170 80h720" stroke="#a89a87"/>
+  <g fill="#96384a" stroke="#96384a"><ellipse cx="200" cy="83.5" rx="6" ry="4" transform="rotate(-20 200 83.5)"/><path d="M195 84.5v21" stroke-width="2"/></g>
+  <g fill="#96384a" stroke="#96384a"><ellipse cx="333" cy="80.0" rx="6" ry="4" transform="rotate(-20 333 80.0)"/><path d="M328 81.0v21" stroke-width="2"/></g>
+  <g fill="#96384a" stroke="#96384a"><ellipse cx="466" cy="76.5" rx="6" ry="4" transform="rotate(-20 466 76.5)"/><path d="M461 77.5v21" stroke-width="2"/></g>
+  <g fill="#96384a" stroke="#96384a"><ellipse cx="599" cy="80.0" rx="6" ry="4" transform="rotate(-20 599 80.0)"/><path d="M594 81.0v21" stroke-width="2"/></g>
+  <g fill="#96384a" stroke="#96384a"><ellipse cx="732" cy="83.5" rx="6" ry="4" transform="rotate(-20 732 83.5)"/><path d="M727 84.5v21" stroke-width="2"/></g>
+  <g fill="#96384a" stroke="#96384a"><ellipse cx="865" cy="87.0" rx="6" ry="4" transform="rotate(-20 865 87.0)"/><path d="M860 88.0v21" stroke-width="2"/></g>
+  <text x="147" y="163" text-anchor="end" font-size="24" fill="#38647a">Alto</text>
+  <path d="M170 170h720" stroke="#a89a87"/>
+  <path d="M170 163h720" stroke="#a89a87"/>
+  <path d="M170 156h720" stroke="#a89a87"/>
+  <path d="M170 149h720" stroke="#a89a87"/>
+  <path d="M170 142h720" stroke="#a89a87"/>
+  <g fill="#38647a" stroke="#38647a"><ellipse cx="200" cy="163.0" rx="6" ry="4" transform="rotate(-20 200 163.0)"/><path d="M205 162.0v-21" stroke-width="2"/></g>
+  <g fill="#38647a" stroke="#38647a"><ellipse cx="333" cy="159.5" rx="6" ry="4" transform="rotate(-20 333 159.5)"/><path d="M338 158.5v-21" stroke-width="2"/></g>
+  <g fill="#38647a" stroke="#38647a"><ellipse cx="466" cy="156.0" rx="6" ry="4" transform="rotate(-20 466 156.0)"/><path d="M461 157.0v21" stroke-width="2"/></g>
+  <g fill="#38647a" stroke="#38647a"><ellipse cx="599" cy="159.5" rx="6" ry="4" transform="rotate(-20 599 159.5)"/><path d="M604 158.5v-21" stroke-width="2"/></g>
+  <g fill="#38647a" stroke="#38647a"><ellipse cx="732" cy="163.0" rx="6" ry="4" transform="rotate(-20 732 163.0)"/><path d="M737 162.0v-21" stroke-width="2"/></g>
+  <g fill="#38647a" stroke="#38647a"><ellipse cx="865" cy="166.5" rx="6" ry="4" transform="rotate(-20 865 166.5)"/><path d="M870 165.5v-21" stroke-width="2"/></g>
+  <text x="147" y="225" text-anchor="end" font-size="24" fill="#84621f">Tenor</text>
+  <path d="M170 232h720" stroke="#a89a87"/>
+  <path d="M170 225h720" stroke="#a89a87"/>
+  <path d="M170 218h720" stroke="#a89a87"/>
+  <path d="M170 211h720" stroke="#a89a87"/>
+  <path d="M170 204h720" stroke="#a89a87"/>
+  <g fill="#84621f" stroke="#84621f"><ellipse cx="200" cy="214.5" rx="6" ry="4" transform="rotate(-20 200 214.5)"/><path d="M195 215.5v21" stroke-width="2"/></g>
+  <g fill="#84621f" stroke="#84621f"><ellipse cx="333" cy="214.5" rx="6" ry="4" transform="rotate(-20 333 214.5)"/><path d="M328 215.5v21" stroke-width="2"/></g>
+  <g fill="#84621f" stroke="#84621f"><ellipse cx="466" cy="211.0" rx="6" ry="4" transform="rotate(-20 466 211.0)"/><path d="M461 212.0v21" stroke-width="2"/></g>
+  <g fill="#84621f" stroke="#84621f"><ellipse cx="599" cy="214.5" rx="6" ry="4" transform="rotate(-20 599 214.5)"/><path d="M594 215.5v21" stroke-width="2"/></g>
+  <g fill="#84621f" stroke="#84621f"><ellipse cx="732" cy="214.5" rx="6" ry="4" transform="rotate(-20 732 214.5)"/><path d="M727 215.5v21" stroke-width="2"/></g>
+  <g fill="#84621f" stroke="#84621f"><ellipse cx="865" cy="218.0" rx="6" ry="4" transform="rotate(-20 865 218.0)"/><path d="M860 219.0v21" stroke-width="2"/></g>
+  <text x="147" y="287" text-anchor="end" font-size="24" fill="#3e7160">Bass</text>
+  <path d="M170 294h720" stroke="#a89a87"/>
+  <path d="M170 287h720" stroke="#a89a87"/>
+  <path d="M170 280h720" stroke="#a89a87"/>
+  <path d="M170 273h720" stroke="#a89a87"/>
+  <path d="M170 266h720" stroke="#a89a87"/>
+  <g fill="#3e7160" stroke="#3e7160"><ellipse cx="200" cy="283.5" rx="6" ry="4" transform="rotate(-20 200 283.5)"/><path d="M205 282.5v-21" stroke-width="2"/></g>
+  <g fill="#3e7160" stroke="#3e7160"><ellipse cx="333" cy="273.0" rx="6" ry="4" transform="rotate(-20 333 273.0)"/><path d="M328 274.0v21" stroke-width="2"/></g>
+  <g fill="#3e7160" stroke="#3e7160"><ellipse cx="466" cy="269.5" rx="6" ry="4" transform="rotate(-20 466 269.5)"/><path d="M461 270.5v21" stroke-width="2"/></g>
+  <g fill="#3e7160" stroke="#3e7160"><ellipse cx="599" cy="273.0" rx="6" ry="4" transform="rotate(-20 599 273.0)"/><path d="M594 274.0v21" stroke-width="2"/></g>
+  <g fill="#3e7160" stroke="#3e7160"><ellipse cx="732" cy="283.5" rx="6" ry="4" transform="rotate(-20 732 283.5)"/><path d="M737 282.5v-21" stroke-width="2"/></g>
+  <g fill="#3e7160" stroke="#3e7160"><ellipse cx="865" cy="280.0" rx="6" ry="4" transform="rotate(-20 865 280.0)"/><path d="M860 281.0v21" stroke-width="2"/></g>
+  <path d="M599 304v12" stroke="#954716" stroke-width="2"/>
+  <text x="599" y="344" text-anchor="middle" font-size="25" fill="#663810">Harmonic coherence</text>
+</svg>

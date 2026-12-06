@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 215" font-family="Georgia, serif"><title>DeepBach: Revise this note</title>
+<rect width="360" height="215" rx="10" fill="#faf6ef"/>
+<text x="180" y="32" text-anchor="middle" font-size="23" fill="#302924">DeepBach</text>
+<rect x="160" y="60" width="40" height="85" rx="8" fill="#f1dcc2"/>
+<path d="M26 90h308" stroke="#a89a87"/>
+<path d="M26 98h308" stroke="#a89a87"/>
+<path d="M26 106h308" stroke="#a89a87"/>
+<path d="M26 114h308" stroke="#a89a87"/>
+<path d="M26 122h308" stroke="#a89a87"/>
+<g fill="#332e2a" stroke="#332e2a"><ellipse cx="60" cy="122" rx="7" ry="5" transform="rotate(-20 60 122)"/><path d="M66 120v-31" stroke-width="2"/></g>
+<g fill="#332e2a" stroke="#332e2a"><ellipse cx="120" cy="114" rx="7" ry="5" transform="rotate(-20 120 114)"/><path d="M126 112v-31" stroke-width="2"/></g>
+<g fill="#954716" stroke="#954716"><ellipse cx="180" cy="106" rx="7" ry="5" transform="rotate(-20 180 106)"/><path d="M186 104v-31" stroke-width="2"/></g>
+<g fill="#332e2a" stroke="#332e2a"><ellipse cx="240" cy="114" rx="7" ry="5" transform="rotate(-20 240 114)"/><path d="M246 112v-31" stroke-width="2"/></g>
+<g fill="#332e2a" stroke="#332e2a"><ellipse cx="300" cy="98" rx="7" ry="5" transform="rotate(-20 300 98)"/><path d="M306 96v-31" stroke-width="2"/></g>
+<path d="M60 155H166m-9 -5 9 5 -9 5 M300 155H194m9 -5 -9 5 9 5" fill="none" stroke="#954716" stroke-width="2.5"/>
+<text x="180" y="191" text-anchor="middle" font-size="20" fill="#663810">Revise this note</text></svg>

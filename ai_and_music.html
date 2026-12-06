@@ -60,7 +60,16 @@
         </section>
         
         <section>
-          <h2>Four voices, one chorale</h2>
+          <h2>The idea</h2>
+          <p>Traditional models generate music sequentially. DeepBach uses <strong>pseudo-Gibbs</strong> sampling
+            to revise notes one at a time, taking into account the musical context both before
+            and after each note.</p>
+          <div class="fragment" style="display: flex; justify-content: center; gap: 3%;">
+            <img src="images/sequential-generation.svg" style="width: 46%; height: auto;"
+                 alt="Earlier notes guide the addition of a new note at the end of the phrase.">
+            <img src="images/deepbach-revision.svg" style="width: 46%; height: auto;"
+                 alt="Notes on both sides guide the revision of a highlighted note in the middle.">
+          </div>
         </section>
 
         <section>
